@@ -2,6 +2,26 @@ When you open your terminal application ( or even when you open a new shell tab/
 
 ![Sample Prompt](https://github.com/web-advanced-fall-2016/class-wiki/assets/img/sample-prompt.png)
 
-The texts in Green,Blue and Yellow are the prefixed bash prompt that I will get for all the new line of commands. Basically, everything before `$` sign is my prompt and provide me with additional information. Your prompt might (most probably) different from me. Anyone can customize the prompt in order to meet his/her needs. What determines designates this prompt are
+The texts in Green,Blue and Yellow are the prefixed bash prompt that I will get for all the new line of commands. Basically, everything before `$` sign is my prompt and provide me with additional information. Your prompt might (most probably) different from me. Anyone can customize the prompt in order to meet his/her needs. What determines or designates the structure and the style of your bash prompt are `PS{n}` variables that get loaded every time you open a new Shell.  Also, you can change this variable for your current open shell, go ahead and put in these commands in your shell:
+
+1. `echo $PS1`    
+  This is what I get:
+  ![Echo PS1](https://github.com/web-advanced-fall-2016/class-wiki/assets/img/echo-ps1.png)
+2. `PS1="this command will change your bash prompt to this string$ "`    
+  This is what I get:
+ ![Temporary PS1 Change](https://github.com/web-advanced-fall-2016/class-wiki/assets/img/ps1-temp-change.png)
+
+Well, this new bash prompt is just temporary and will go away when you open a new shell. In order to make this bash prompt permanent, you should assign `PS{n}` variables in a `~/.bashrc` file. Every time you open a new shell, it'll load and execute this file which makes it permanent. For more information on the available variable that you can use in your bash prompt or how to make them colorful look into the following links:    
+[Bash Prompt Basics](https://linuxconfig.org/bash-prompt-basics)    
+[Another good walkthrough](http://www.cyberciti.biz/tips/howto-linux-unix-bash-shell-setup-prompt.html)    
+[Online Bash Prompt Generator](http://bashrcgenerator.com/)    
+
+Now that we know what bash prompt is, we want to leverage from git-prompt.sh in our bash prompt. This script will gives us helpful information about the current state of our git repositories( if any in the current directory ). Like which branch are we looking at, or if there are any staged files or any modified files. This is how your bash prompt will look if you have git-prompt.sh integrated:    
+![git-prompt](https://github.com/web-advanced-fall-2016/class-wiki/assets/img/git-prompt.png)    
+Right at the end of the prompt you can see that we are in `master` branch and `%` sign show that we have Untracked files. Also `<>` shows that this branch has an upstream branch in a remote repository.    
+
+
+
+
 
 
