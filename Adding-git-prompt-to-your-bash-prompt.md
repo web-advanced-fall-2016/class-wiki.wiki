@@ -26,7 +26,7 @@ Right at the end of the prompt you can see that we are in `master` branch and `%
 ##Setup your bash environment
 Basically, you have to download `git-prompt.sh` from `https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh` and place it somewhere in your computer (Home Folder?) and then link this file to your `~/.bashrc` to use it. For details on how to do so, read the readme section at the beginning of `https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh`.    
   
-That said, I have uploaded a compressed folder which has been put together by [@Roy Vanegas](http://roy.vanegas.org/). It's [**here**](https://github.com/web-advanced-fall-2016/class-wiki/bash-environment.zip) on our [class-wiki](https://github.com/web-advanced-fall-2016/class-wiki/) repository. Go on download the folder. Uncompress it in your Home (`cd ~`) directory. Replace it with the current `~/.bashrc` if needed. If you don't want to lose your current `~/.bashrc` config, make a copy of it before replacing it with the new one(`cp ~/.bashrc ~./bashrc.backup`).
+That said, I have uploaded a compressed folder which has been put together by [@Roy Vanegas](http://roy.vanegas.org/). It's [**here**](https://github.com/web-advanced-fall-2016/class-wiki/blob/master/bash_environment.zip?raw=true) on our [class-wiki](https://github.com/web-advanced-fall-2016/class-wiki/) repository. Go on download the folder. Uncompress it in your Home (`cd ~`) directory. Replace it with the current `~/.bashrc` if needed. If you don't want to lose your current `~/.bashrc` config, make a copy of it before replacing it with the new one(`cp ~/.bashrc ~./bashrc.backup`).
 
 
 
